@@ -1,14 +1,16 @@
-div  p{
+.container p {
     color: green;
     font-size: 32px;
     font-weight: bold;
-    margin: 2px;
+    margin: 5px 0;
     text-align: center;
-}
-    div{
-        text-align: center;
-    }
 
-    p{
-        text-align: center;
+
+}
+/* Default styling for all other paragraphs */
+
+p {
+    text-align: left;
+    font-size: 20px;
+    color: black;
     }
